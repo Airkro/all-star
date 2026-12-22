@@ -13,12 +13,8 @@
     "prepare": "nice-move git hooks",
     "version:pin": "syncpack fix"
   },
-  "workspaces": [
-    "packages/*",
-    "tools/*"
-  ],
   "dependencies": {
-    "@vue-mini/core": "^1.2.14",
+    "@vue-mini/core": "^1.2.16",
     "react": "catalog:",
     "react-dom": "catalog:",
     "vue": "catalog:"
@@ -26,24 +22,24 @@
   "devDependencies": {
     "@bring-it/cli": "^0.11.3",
     "@bring-it/npm": "^0.9.6",
-    "@nice-move/syncpack-config": "^0.6.0",
-    "eslint": "^9.39.5",
+    "@nice-move/syncpack-config": "^0.6.2",
+    "eslint": "catalog:",
     "garou": "catalog:",
     "prettier": "catalog:",
     "stylelint": "catalog:",
-    "syncpack": "^15.3.2",
+    "syncpack": "^15.6.0",
     "typescript": "catalog:"
   },
   "peerDependencies": {
     "@all-star/base": "workspace:^",
     "@all-star/react": "workspace:^",
     "@all-star/vue": "workspace:^",
-    "@types/react": "~18.3.31"
+    "@types/react": "~18.3.33"
   },
-  "packageManager": "pnpm@10.34.5",
+  "packageManager": "pnpm@12.30.1",
   "engines": {
-    "node": "^24.0.0",
-    "pnpm": "^10.34.5"
+    "node": "^26.0.0",
+    "pnpm": "^12.30.1"
   },
   "prettier": "@nice-move/prettier-config",
   "stylelint": {

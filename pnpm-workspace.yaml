@@ -2,50 +2,54 @@ packages:
   - packages/*
 
 catalog:
-  '@babel/core': ^8.0.1
-  '@best-shot/cli': ^0.20.0
-  '@best-shot/core': ^0.14.0
-  '@best-shot/dev-server': ^0.23.0
-  '@best-shot/preset-asset': ^0.16.0
-  '@best-shot/preset-babel': ^0.19.1
-  '@best-shot/preset-mini': ^0.12.0
-  '@best-shot/preset-react': ^0.19.2
-  '@best-shot/preset-style': ^0.17.0
-  '@best-shot/preset-vue': ^0.17.0
-  '@best-shot/preset-web': ^0.19.0
-  '@nice-move/cli': ^0.11.33
-  '@nice-move/eslint-config-base': ^0.15.7
-  '@nice-move/eslint-config-react': ^0.15.7
-  '@nice-move/eslint-config-vue': ^0.15.7
-  '@nice-move/prettier-config': ^0.15.10
-  '@nice-move/stylelint-config': ^0.10.29
-  '@nice-move/tsconfig': ^0.5.0
+  '@babel/core': ^8.1.9
   cheetor: ^0.13.0
-  core-js: ^3.49.0
-  eslint: ^9.39.4
-  garou: '^0.9.21'
-  prettier: ~3.9.5
-  react: '^19.2.7'
-  react-dom: '^19.2.7'
-  stylelint: ^17.14.1
+  core-js: ^3.52.0
+  eslint: ^10.17.0
+  garou: '>=0.10.1'
+  prettier: ~3.10.3
+  react: '>=19.3.1'
+  react-dom: '>=19.3.1'
+  stylelint: ^18.2.0
   typescript: ~6.0.3
-  vue: ~3.5.40
-  webpack: ^5.108.4
+  vue: ~3.5.48
+  webpack: ^5.114.2
+
+catalogs:
+  best-shot:
+    '@best-shot/cli': ^0.20.1
+    '@best-shot/core': ^0.14.4
+    '@best-shot/dev-server': ^0.23.2
+    '@best-shot/preset-asset': ^0.16.1
+    '@best-shot/preset-babel': ^0.19.3
+    '@best-shot/preset-mini': ^0.12.1
+    '@best-shot/preset-react': ^0.20.1
+    '@best-shot/preset-style': ^0.17.3
+    '@best-shot/preset-vue': ^0.17.2
+    '@best-shot/preset-web': ^0.19.2
+
+  nice-move:
+    '@nice-move/cli': ^0.12.3
+    '@nice-move/eslint-config-base': ^0.16.7
+    '@nice-move/eslint-config-react': ^0.16.7
+    '@nice-move/eslint-config-vue': ^0.16.7
+    '@nice-move/prettier-config': ^0.15.12
+    '@nice-move/stylelint-config': ^0.11.5
+    '@nice-move/tsconfig': ^0.5.0
 
 configDependencies:
-  pnpm-plugin-nice-move: 0.3.6+sha512-r29ZIK+qcmhe98Jv8hchUBCGnM37P73iDLlHGEZGzM00e9SGYYMaJ6qLeeUer1zakblBzIAbsn2F2IiF8UoZWQ==
+  pnpm-plugin-nice-move: ^0.3.9
 
 minimumReleaseAgeExclude:
   - postcss-preset-evergreen
   - babel-preset-evergreen
   - browserslist
   - baseline-browser-mapping
+  - webpack@5.114.2
 
 overrides:
   eslint: 'catalog:'
-  eslint-plugin-react-hooks: ^5.2.0
   sass: '-'
 
 trustPolicyExclude:
-  - miniprogram-api-typings
   - semver
