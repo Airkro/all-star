@@ -16,7 +16,7 @@ export default defineConfig(import.meta.url, {
       dependencies: ['@all-star/*'],
       dependencyTypes: ['local'],
       label: 'Same version',
-      pinVersion: '0.24.0',
+      pinVersion: '0.24.1',
       severity: {
         RefuseToPinLocal: 'fix',
       },

@@ -18,7 +18,7 @@ catalog:
 catalogs:
   best-shot:
     '@best-shot/cli': ^0.20.1
-    '@best-shot/core': ^0.14.4
+    '@best-shot/core': ^0.14.5
     '@best-shot/dev-server': ^0.23.2
     '@best-shot/preset-asset': ^0.16.1
     '@best-shot/preset-babel': ^0.19.3
