@@ -26,7 +26,7 @@ catalogs:
     '@best-shot/preset-react': ^0.20.1
     '@best-shot/preset-style': ^0.17.3
     '@best-shot/preset-vue': ^0.17.2
-    '@best-shot/preset-web': ^0.19.2
+    '@best-shot/preset-web': ^0.19.3
 
   nice-move:
     '@nice-move/cli': ^0.12.3
