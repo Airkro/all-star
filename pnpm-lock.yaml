@@ -219,8 +219,8 @@ catalogs:
       specifier: ^0.17.2
       version: 0.17.2
     '@best-shot/preset-web':
-      specifier: ^0.19.4
-      version: 0.19.4
+      specifier: ^0.19.5
+      version: 0.19.5
   default:
     '@babel/core':
       specifier: ^8.1.9
@@ -363,7 +363,7 @@ importers:
         version: 0.17.3(@best-shot/core@0.14.6(postcss@8.5.35)(webpack@5.114.4(@napi-rs/image@1.16.1)(postcss@8.5.35)))(supports-color@8.1.1)(typescript@6.0.3)(webpack@5.114.4(@napi-rs/image@1.16.1)(postcss@8.5.35))
       '@best-shot/preset-web':
         specifier: catalog:best-shot
-        version: 0.19.4(@best-shot/core@0.14.6(postcss@8.5.35)(webpack@5.114.4(@napi-rs/image@1.16.1)(postcss@8.5.35)))(webpack@5.114.4(@napi-rs/image@1.16.1)(postcss@8.5.35))
+        version: 0.19.5(@best-shot/core@0.14.6(postcss@8.5.35)(webpack@5.114.4(@napi-rs/image@1.16.1)(postcss@8.5.35)))(webpack@5.114.4(@napi-rs/image@1.16.1)(postcss@8.5.35))
       '@nice-move/cli':
         specifier: catalog:nice-move
         version: 0.12.3
@@ -495,7 +495,7 @@ importers:
         version: 0.17.3(@best-shot/core@0.14.6(postcss@8.5.35)(webpack@5.114.4(@napi-rs/image@1.16.1)(postcss@8.5.35)))(supports-color@8.1.1)(typescript@6.0.3)(webpack@5.114.4(@napi-rs/image@1.16.1)(postcss@8.5.35))
       '@best-shot/preset-web':
         specifier: catalog:best-shot
-        version: 0.19.4(@best-shot/core@0.14.6(postcss@8.5.35)(webpack@5.114.4(@napi-rs/image@1.16.1)(postcss@8.5.35)))(webpack@5.114.4(@napi-rs/image@1.16.1)(postcss@8.5.35))
+        version: 0.19.5(@best-shot/core@0.14.6(postcss@8.5.35)(webpack@5.114.4(@napi-rs/image@1.16.1)(postcss@8.5.35)))(webpack@5.114.4(@napi-rs/image@1.16.1)(postcss@8.5.35))
       '@nice-move/cli':
         specifier: catalog:nice-move
         version: 0.12.3
@@ -567,7 +567,7 @@ importers:
         version: 0.17.2(@best-shot/core@0.14.6(postcss@8.5.35)(webpack@5.114.4(@napi-rs/image@1.16.1)(postcss@8.5.35)))(@best-shot/preset-style@0.17.3(@best-shot/core@0.14.6(postcss@8.5.35)(webpack@5.114.4(@napi-rs/image@1.16.1)(postcss@8.5.35)))(supports-color@8.1.1)(typescript@6.0.3)(webpack@5.114.4(@napi-rs/image@1.16.1)(postcss@8.5.35)))(@vue/compiler-sfc@3.5.48)(vue@3.5.48(typescript@6.0.3))(webpack@5.114.4(@napi-rs/image@1.16.1)(postcss@8.5.35))
       '@best-shot/preset-web':
         specifier: catalog:best-shot
-        version: 0.19.4(@best-shot/core@0.14.6(postcss@8.5.35)(webpack@5.114.4(@napi-rs/image@1.16.1)(postcss@8.5.35)))(webpack@5.114.4(@napi-rs/image@1.16.1)(postcss@8.5.35))
+        version: 0.19.5(@best-shot/core@0.14.6(postcss@8.5.35)(webpack@5.114.4(@napi-rs/image@1.16.1)(postcss@8.5.35)))(webpack@5.114.4(@napi-rs/image@1.16.1)(postcss@8.5.35))
       '@nice-move/cli':
         specifier: catalog:nice-move
         version: 0.12.3
@@ -1329,11 +1329,11 @@ packages:
       '@vue/compiler-sfc': ~3.5.46
       vue: ~3.5.48
 
-  '@best-shot/preset-web@0.19.4':
-    resolution: {integrity: sha512-HFJIvEBv6qfmEjBPmd6BR+YLYxRRzwraVQA220rXWQ4gtIg0KA9fxjcFbOH+NX23xMSTEeX4+V5X/7YoM8EBSw==}
+  '@best-shot/preset-web@0.19.5':
+    resolution: {integrity: sha512-m/1ttMJcQgRzh/UZbllNUvXo4Ng52BtfoLRLuLBGvYOhe4NSfR+9RXgzL0/hAhRCIj8UWmqcBOZ0TfIetE4lCQ==}
     engines: {node: ^26.0.0}
     peerDependencies:
-      '@best-shot/core': ^0.14.5
+      '@best-shot/core': ^0.14.6
       webpack: ^5.114.1
 
   '@best-shot/validator@0.7.1':
@@ -6507,7 +6507,7 @@ snapshots:
     transitivePeerDependencies:
       - webpack
 
-  '@best-shot/preset-web@0.19.4(@best-shot/core@0.14.6(postcss@8.5.35)(webpack@5.114.4(@napi-rs/image@1.16.1)(postcss@8.5.35)))(webpack@5.114.4(@napi-rs/image@1.16.1)(postcss@8.5.35))':
+  '@best-shot/preset-web@0.19.5(@best-shot/core@0.14.6(postcss@8.5.35)(webpack@5.114.4(@napi-rs/image@1.16.1)(postcss@8.5.35)))(webpack@5.114.4(@napi-rs/image@1.16.1)(postcss@8.5.35))':
     dependencies:
       '@best-shot/core': 0.14.6(postcss@8.5.35)(webpack@5.114.4(@napi-rs/image@1.16.1)(postcss@8.5.35))
       slash: 5.1.0
